@@ -19,8 +19,8 @@ All content is in the `AP_Statistics_Notes.ipynb` Jupyter notebook and is presen
 You can view the notebook directly on GitHub, but for an interactive experience, you can launch it via **Binder**. Binder allows you to run the notebook in a live, cloud-based environment without needing to install any software on your computer.
 
 Simply click the **"launch binder"** badge to start.
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/sagart23/AP_Statistics/HEAD)
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://hub.gesis.mybinder.org/user/sagart23-ap_statistics-vb41mvvw/lab/tree/AP_Stats.ipynb)
 ***
 
 ### **Contribution**
