@@ -1,4 +1,4 @@
-You've got### **AP Statistics Study Notes: Describing Quantitative Data** 📝📊
+### **AP Statistics Study Notes: Describing Quantitative Data** 📝📊
 
 Welcome to my AP Statistics study notes repository! This notebook focuses on the core concepts of **describing quantitative data**, a fundamental topic in the AP Statistics curriculum.
 
